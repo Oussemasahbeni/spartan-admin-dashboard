@@ -2,12 +2,12 @@ import { Directive } from '@angular/core';
 import { classes } from '@spartan-ng/helm/utils';
 
 @Directive({
-  selector: '[hlmSheetHeader],hlm-sheet-header',
-  exportAs: 'hlmSheetHeader',
-  host: { 'data-slot': 'sheet-header' },
+	selector: '[hlmSheetHeader],hlm-sheet-header',
+	exportAs: 'hlmSheetHeader',
+	host: { 'data-slot': 'sheet-header' },
 })
 export class HlmSheetHeader {
-  constructor() {
-    classes(() => 'flex flex-col gap-0.5 p-4');
-  }
+	constructor() {
+		classes(() => 'gap-0.5 p-4 flex flex-col');
+	}
 }

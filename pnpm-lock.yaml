@@ -152,8 +152,8 @@ importers:
         specifier: ^36.0.0
         version: 36.0.0(@ng-icons/core@36.0.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@schematics/angular@22.3.0(chokidar@6.0.0))(rxjs@7.8.2))
       '@spartan-ng/brain':
-        specifier: ^1.10.0
-        version: 1.10.0(44b9d82949ed7d7a635480b367f3675b)
+        specifier: ^1.11.2
+        version: 1.11.2(44b9d82949ed7d7a635480b367f3675b)
       '@tanstack/angular-charts':
         specifier: 1.1.0
         version: 1.1.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)))(preact@10.29.7)
@@ -219,8 +219,8 @@ importers:
         specifier: ^8.3.0
         version: 8.3.0
       '@spartan-ng/cli':
-        specifier: ^1.10.0
-        version: 1.10.0(621e267eac69695d4aee3550338886ad)
+        specifier: ^1.11.2
+        version: 1.11.2(621e267eac69695d4aee3550338886ad)
       '@tailwindcss/postcss':
         specifier: ^4.3.0
         version: 4.3.0
@@ -2961,8 +2961,8 @@ packages:
   '@sinclair/typebox@0.34.49':
     resolution: {integrity: sha512-brySQQs7Jtn0joV8Xh9ZV/hZb9Ozb0pmazDIASBkYKCjXrXU3mpcFahmK/z4YDhGkQvP9mWJbVyahdtU5wQA+A==}
 
-  '@spartan-ng/brain@1.10.0':
-    resolution: {integrity: sha512-BPN2IDPfZrn4lquaZ0Twx9aFPc+x0VNiFcRIHeukZQtZFTRheXPyyTvug1f8W0IN4gLcvc8wqzy3KPudM/nRwA==}
+  '@spartan-ng/brain@1.11.2':
+    resolution: {integrity: sha512-+PpivzKm24SbxjyDzDVsZpLXY7h5PmIUHXzgRrNV/bhsPgrWGmwxpzd631rNmqx4nRJS1LbU7oPctTDQIuJ/aA==}
     peerDependencies:
       '@angular/cdk': '>=21.0.0 <23.0.0'
       '@angular/common': '>=21.0.0 <23.0.0'
@@ -2976,8 +2976,8 @@ packages:
       luxon:
         optional: true
 
-  '@spartan-ng/cli@1.10.0':
-    resolution: {integrity: sha512-hLBXoXypF8IO7vNtqINW/gvO+WTRwpIKGjAWmX3nnIXvTFz9xzH1pgw+jd0NjPAhlGDCKBoXevmBYLh0WqAy+w==}
+  '@spartan-ng/cli@1.11.2':
+    resolution: {integrity: sha512-8Eow8QqknEyr1Yq03+lzQPJ/eFhMvt5hVOyikWu6BJKFAO99iUki/Fx6y7wfaG6Dm2NWaYBQwTK/6M5baFmYGA==}
     peerDependencies:
       tslib: ^2.3.0
 
@@ -10495,7 +10495,7 @@ snapshots:
 
   '@sinclair/typebox@0.34.49': {}
 
-  '@spartan-ng/brain@1.10.0(44b9d82949ed7d7a635480b367f3675b)':
+  '@spartan-ng/brain@1.11.2(44b9d82949ed7d7a635480b367f3675b)':
     dependencies:
       '@angular/cdk': 22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)))(rxjs@7.8.2))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2)
@@ -10508,7 +10508,7 @@ snapshots:
     optionalDependencies:
       luxon: 3.7.2
 
-  '@spartan-ng/cli@1.10.0(621e267eac69695d4aee3550338886ad)':
+  '@spartan-ng/cli@1.11.2(621e267eac69695d4aee3550338886ad)':
     dependencies:
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)
       '@nx/angular': 22.7.5(53fee2ff8420d9ad8b45c99c4915d1f0)

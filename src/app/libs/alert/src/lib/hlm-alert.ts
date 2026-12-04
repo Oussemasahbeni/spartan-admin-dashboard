@@ -21,17 +21,17 @@ const alertVariants = cva(
 export type AlertVariants = VariantProps<typeof alertVariants>;
 
 @Directive({
-  selector: 'hlm-alert,[hlmAlert]',
-  exportAs: 'hlmAlert',
-  host: {
-    'data-slot': 'alert',
-    role: 'alert',
-  },
+	selector: 'hlm-alert,[hlmAlert]',
+	exportAs: 'hlmAlert',
+	host: {
+		'data-slot': 'alert',
+		role: 'alert',
+	},
 })
 export class HlmAlert {
-  public readonly variant = input<AlertVariants['variant']>('default');
+	public readonly variant = input<AlertVariants['variant']>('default');
 
-  constructor() {
-    classes(() => alertVariants({ variant: this.variant() }));
-  }
+	constructor() {
+		classes(() => alertVariants({ variant: this.variant() }));
+	}
 }

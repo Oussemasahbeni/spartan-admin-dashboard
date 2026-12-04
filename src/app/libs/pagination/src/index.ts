@@ -20,13 +20,13 @@ export * from './lib/hlm-pagination-previous';
 export * from './lib/hlm-pagination.token';
 
 export const HlmPaginationImports = [
-  HlmPagination,
-  HlmPaginationContent,
-  HlmPaginationItem,
-  HlmPaginationLink,
-  HlmPaginationPrevious,
-  HlmPaginationNext,
-  HlmPaginationEllipsis,
-  HlmNumberedPagination,
-  HlmNumberedPaginationQueryParams,
+	HlmPagination,
+	HlmPaginationContent,
+	HlmPaginationItem,
+	HlmPaginationLink,
+	HlmPaginationPrevious,
+	HlmPaginationNext,
+	HlmPaginationEllipsis,
+	HlmNumberedPagination,
+	HlmNumberedPaginationQueryParams,
 ] as const;

@@ -3,13 +3,13 @@ import { BrnComboboxValue } from '@spartan-ng/brain/combobox';
 import { classes } from '@spartan-ng/helm/utils';
 
 @Directive({
-  selector: '[hlmComboboxValue],hlm-combobox-value',
-  exportAs: 'hlmComboboxValue',
-  hostDirectives: [{ directive: BrnComboboxValue, inputs: ['placeholder'] }],
-  host: { 'data-slot': 'combobox-value' },
+	selector: '[hlmComboboxValue],hlm-combobox-value',
+	exportAs: 'hlmComboboxValue',
+	hostDirectives: [{ directive: BrnComboboxValue, inputs: ['placeholder'] }],
+	host: { 'data-slot': 'combobox-value' },
 })
 export class HlmComboboxValue {
-  constructor() {
-    classes(() => 'data-hidden:hidden');
-  }
+	constructor() {
+		classes(() => 'data-hidden:hidden');
+	}
 }

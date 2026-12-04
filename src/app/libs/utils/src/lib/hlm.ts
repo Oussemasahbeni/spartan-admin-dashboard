@@ -23,5 +23,5 @@ export const hlm = cn;
  * The classes are merged with `hlm`.
  */
 export function classes(computed: () => ClassValue[] | string, options: Omit<BrnClassesOptions, 'merge'> = {}) {
-  brnClasses(computed, { ...options, merge: hlm });
+	brnClasses(computed, { ...options, merge: hlm });
 }

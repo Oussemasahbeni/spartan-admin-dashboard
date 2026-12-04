@@ -3,7 +3,7 @@ import { classes } from '@spartan-ng/helm/utils';
 
 @Directive({ selector: '[hlmSelectValuesContent],hlm-select-values-content', exportAs: 'hlmSelectValuesContent' })
 export class HlmSelectValuesContent {
-  constructor() {
-    classes(() => 'flex gap-2');
-  }
+	constructor() {
+		classes(() => 'gap-2 flex');
+	}
 }

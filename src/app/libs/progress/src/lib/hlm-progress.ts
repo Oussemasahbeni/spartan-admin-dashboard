@@ -3,13 +3,13 @@ import { BrnProgress } from '@spartan-ng/brain/progress';
 import { classes } from '@spartan-ng/helm/utils';
 
 @Directive({
-  selector: 'hlm-progress,[hlmProgress]',
-  exportAs: 'hlmProgress',
-  hostDirectives: [{ directive: BrnProgress, inputs: ['value', 'max', 'getValueLabel'] }],
-  host: { 'data-slot': 'progress' },
+	selector: 'hlm-progress,[hlmProgress]',
+	exportAs: 'hlmProgress',
+	hostDirectives: [{ directive: BrnProgress, inputs: ['value', 'max', 'getValueLabel'] }],
+	host: { 'data-slot': 'progress' },
 })
 export class HlmProgress {
-  constructor() {
-    classes(() => 'bg-muted relative inline-flex h-1 w-full overflow-hidden rounded-full');
-  }
+	constructor() {
+		classes(() => 'bg-muted h-1 rounded-full relative inline-flex w-full overflow-hidden');
+	}
 }
